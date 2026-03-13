@@ -44,4 +44,4 @@ jobs:
               with:
                 context: .
                 push: true
-                tags: user/app:latest
+                tags: ghcr.io/alexandrolopez124/Practica_10David:latest
